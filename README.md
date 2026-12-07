@@ -2,13 +2,18 @@
 
 An interactive retail sales analytics dashboard built using Python, Pandas, SQLite, SQL, Streamlit and Plotly.
 
-## Project Overview
+## 🚀 Live Dashboard
+
+**Explore the deployed application:**
+https://retailpulse-sales-analytics-y9pn4qjrxgmazj4yhzgyos.streamlit.app/
+
+## 📌 Project Overview
 
 RetailPulse is a retail business intelligence project designed to analyze sales performance, revenue, profitability, product performance and regional business trends.
 
 It transforms raw retail sales data into meaningful business insights through an interactive dashboard.
 
-## Key Features
+## ✨ Key Features
 
 - Interactive dashboard with a professional dark theme
 - KPI cards for Total Revenue, Total Profit, Total Orders and Profit Margin
@@ -21,7 +26,7 @@ It transforms raw retail sales data into meaningful business insights through an
 - Business insights based on sales performance
 - Detailed sales records
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 - **Python** – Core programming
 - **Pandas** – Data cleaning and analysis
@@ -29,12 +34,14 @@ It transforms raw retail sales data into meaningful business insights through an
 - **SQL** – Data querying and aggregation
 - **Streamlit** – Interactive dashboard
 - **Plotly** – Data visualization
+- **Git & GitHub** – Version control and source code hosting
 
-## Dataset
+## 📊 Dataset
 
 The project uses a generated synthetic retail dataset containing 500 sales records.
 
 The dataset includes:
+
 - Order ID
 - Order Date
 - Product
@@ -48,18 +55,21 @@ The dataset includes:
 
 **Note:** The dataset is synthetic and created for educational and portfolio demonstration purposes. It does not represent actual company sales.
 
-## Business Metrics
+## 📈 Business Metrics
 
-- Total Revenue: ₹1,46,75,800
-- Total Profit: ₹38,28,500
-- Profit Margin: 26.09%
-- Total Records: 500
+| Metric | Value |
+|---|---:|
+| Total Revenue | ₹1,46,75,800 |
+| Total Profit | ₹38,28,500 |
+| Profit Margin | 26.09% |
+| Total Records | 500 |
 
-## Data Validation
+## ✅ Data Validation
 
-A separate quality-check script (`verify.py`) validates the CSV data against the SQLite database.
+A separate quality-check script (`verify.py`) validates CSV data against the SQLite database.
 
 Validation results:
+
 - Record count consistency: PASS
 - Revenue consistency: PASS
 - Profit consistency: PASS
@@ -67,7 +77,7 @@ Validation results:
 - Duplicate Order IDs: 0
 - Invalid quantities: 0
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 RetailPulse/
@@ -89,12 +99,12 @@ RetailPulse/
 └── .gitignore
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/RetailPulse-Sales-Analytics.git
+git clone https://github.com/AafrinBanu0212/RetailPulse-Sales-Analytics.git
 ```
 
 ### 2. Navigate to the project folder
@@ -137,7 +147,7 @@ python database.py
 streamlit run app.py
 ```
 
-## Quality Testing
+## 🧪 Quality Testing
 
 Run the validation script:
 
@@ -145,7 +155,7 @@ Run the validation script:
 python verify.py
 ```
 
-## Project Objective
+## 🎯 Project Objective
 
 The objective of RetailPulse is to demonstrate practical skills in data cleaning, exploratory data analysis, SQL database management, business intelligence and interactive data visualization.
 
