@@ -7,6 +7,22 @@ An interactive retail sales analytics dashboard built using Python, Pandas, SQLi
 **Explore the deployed application:**
 https://retailpulse-sales-analytics-y9pn4qjrxgmazj4yhzgyos.streamlit.app/
 
+
+## 📸 Dashboard Preview
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### 2. Sales Trends
+![Sales Trends](screenshots/sales_trends.png)
+
+### 3. Business Analysis
+![Business Analysis](screenshots/business_analysis.png)
+
+### 4. Detailed Sales Records
+![Detailed Sales Records](screenshots/detailed_records.png)
+
+
 ## 📌 Project Overview
 
 RetailPulse is a retail business intelligence project designed to analyze sales performance, revenue, profitability, product performance and regional business trends.
